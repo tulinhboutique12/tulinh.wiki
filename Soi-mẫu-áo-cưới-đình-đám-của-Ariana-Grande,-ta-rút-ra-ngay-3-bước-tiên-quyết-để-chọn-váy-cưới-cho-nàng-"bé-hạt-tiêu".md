@@ -1,4 +1,4 @@
-Soi mẫu áo [https://tulinhboutique.com/blogs/kinh-nghiem-cuoi/y-tuong-anh-vay-cuoi-dep](ảnh váy cưới đẹp) lấp lánh cưới đình đám của Ariana Grande, ta rút ra ngay 3 bước tiên quyết để chọn váy cưới cho nàng "bé hạt tiêu"
+Soi mẫu áo [ảnh váy cưới đẹp](https://tulinhboutique.com/blogs/kinh-nghiem-cuoi/y-tuong-anh-vay-cuoi-dep) lấp lánh cưới đình đám của Ariana Grande, ta rút ra ngay 3 bước tiên quyết để chọn váy cưới cho nàng "bé hạt tiêu"
 Cao 1m54 như Ariana Grande mà còn chọn được áo cưới ưng ý thì các nàng "bé hạt tiêu" lo gì nhỉ?
 Chẳng sai khi coi mẫu [váy cưới](https://tulinhboutique.com/) của Ariana Grande được coi là "Mẫu váy cưới của năm" bởi chỉ trong thời gian ngắn, nó đã trở thành từ khoá được tìm kiếm liên tục trên Google, gây sốt cộng đồng mạng và khiến dân sành điệu phải quan tâm tới vậy.
 Đẹp quá phải không?
